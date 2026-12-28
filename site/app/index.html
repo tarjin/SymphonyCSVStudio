@@ -982,6 +982,9 @@ select#track2PresetSelect optgroup {
     width:290px;padding:14px;box-shadow:0 10px 24px #090611bb;
     border:1px solid #9977c5;border-radius:9px;background:#241a36}
   .scsv-session-dropdown button{width:100%;text-align:center}
+  .scsv-session-dropdown a.scsv-more-link{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-height:40px;margin-top:9px;padding:9px 16px;border:1.5px solid #b68add;border-radius:9px;background:#473267;color:#fff;font:700 15px/1.25 Inter,"Segoe UI",Arial,sans-serif;text-align:center;text-decoration:none}
+  .scsv-session-dropdown a.scsv-more-link:hover{background:#60408a;border-color:#dec7ff}
+  .scsv-session-dropdown a.scsv-more-link:focus-visible{outline:2px solid #e7caff;outline-offset:3px}
   .scsv-session-dropdown p{font-size:13px;line-height:1.5;margin:11px 0 0;color:#e0cfea}
   .scsv-session-controls button:focus-visible,.scsv-session-more summary:focus-visible{
     outline:2px solid #e7caff;outline-offset:3px}
@@ -1239,13 +1242,15 @@ body.scsv-projects-mode .scsv-more-divider { display:none !important; }
         <button type="button" id="scsv-session-recover" disabled>Recover Session</button>
         <button type="button" id="scsv-announcements-open" aria-haspopup="dialog" aria-controls="scsv-announcements-dialog">Announcements <span id="scsv-announcements-unread" hidden aria-hidden="true"></span></button>
         <details class="scsv-session-more" id="scsv-session-menu">
-          <summary aria-label="More browser session actions">More ▾</summary>
+          <summary aria-label="More Studio actions">More ▾</summary>
           <div class="scsv-session-dropdown">
             <button type="button" id="scsv-session-clear" disabled>Clear Saved Session</button>
             <p>Deletes only the browser recovery copy, not the current composition.</p>
             <p class="scsv-session-size" id="scsv-session-size" aria-live="polite">No saved session</p>
             <div class="scsv-more-divider" role="separator"></div>
             <button type="button" id="scsv-credits-open" aria-haspopup="dialog" aria-controls="scsv-credits-dialog">Credits</button>
+            <a class="scsv-more-link" href="https://www.linkedin.com/in/red5sorcery/" target="_blank" rel="noopener noreferrer" aria-label="Inquiries (opens in a new tab)">Inquiries</a>
+            <a class="scsv-more-link" href="/press/" target="_blank" rel="noopener noreferrer" aria-label="Press &amp; Media Kit (opens in a new tab)">Press &amp; Media Kit</a>
             <button type="button" id="scsv-donate-open" aria-haspopup="dialog" aria-controls="scsv-donate-dialog">Donate</button>
           </div>
         </details>
